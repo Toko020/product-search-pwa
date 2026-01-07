@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#4f46e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Product Search">
+
+
+    <meta charset="UTF-8">
+    <title>ქართული პროდუქტის ძიება</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+    <h1>ყველა პროდუქტი ერთ სივრცეში</h1>
+    <p>მხოლოდ ქართული ვებსაიტები</p>
+</header>
+
+<div class="search-wrapper">
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="რას ეძებ?">
+        <button onclick="searchProduct()">ძიება</button>
+    </div>
+</div>
+
+<div class="categories">
+    <button class="active" onclick="setCategory('', this)">ყველა</button>
+    <button onclick="setCategory('ტელეფონი smartphone', this)">📱 ტელეფონები</button>
+    <button onclick="setCategory('ტექნიკა electronics', this)">🖥️ ტექნიკა</button>
+    <button onclick="setCategory('მანქანა auto', this)">🚗 მანქანები</button>
+    <button onclick="setCategory('ტანსაცმელი clothing', this)">👕 ტანსაცმელი</button>
+    <button onclick="setCategory('ტორტი ნამცხვარი', this)">🎂 ნამცხვრები</button>
+</div>
+
+<div id="loader" class="loader hidden"></div>
+<div id="results" class="results"></div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

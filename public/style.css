@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f4f6fb;
+    color: #1f2937;
+}
+
+/* Header */
+.top {
+    padding: 30px 16px 10px;
+    text-align: center;
+}
+
+.top h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.top p {
+    margin-top: 6px;
+    color: #6b7280;
+}
+
+/* Search */
+.search-wrapper {
+    padding: 20px 16px;
+}
+
+.search-bar {
+    display: flex;
+    background: rgb(107, 103, 103);
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    padding: 18px;
+    font-size: 16px;
+    outline: none;
+    text-align: center;
+}
+
+.search-bar button {
+    border: none;
+    padding: 0 26px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: white;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.search-bar button:hover {
+    opacity: 0.9;
+}
+
+.search-bar input::placeholder {
+    color: #9ca3af;
+}
+
+
+/* Categories */
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 10px 16px 20px;
+    justify-content: center;
+}
+
+.categories button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: white;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.categories button:hover {
+    transform: translateY(-3px);
+}
+
+.categories button.active {
+    background: #4f46e5;
+    color: white;
+}
+
+/* Results */
+.results {
+    padding: 20px 16px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 55px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin: 10px 0;
+    flex-grow: 1;
+}
+
+.card a {
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 12px;
+    background: #eef2ff;
+    color: #4f46e5;
+    font-weight: 500;
+}
+
+/* Loader */
+.loader {
+    margin: 30px auto;
+    width: 44px;
+    height: 44px;
+    border: 4px solid #e5e7eb;
+    border-top: 4px solid #4f46e5;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
